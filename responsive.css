@@ -1,0 +1,96 @@
+@media (min-width: 576px) {
+  section.first h2,
+  .status-container h2,
+  .image-container h2,
+  .details h2 {
+    font-size: 3rem;
+  }
+
+  section.first img {
+    width: 500px;
+  }
+
+  section.first figcaption {
+    font-size: 1rem;
+  }
+
+  .status-container,
+  .image-container,
+  .details,
+  footer {
+    text-align: center;
+    padding: 3rem 0;
+    color: #fff;
+  }
+
+  .status-container .cards .card-status .card-status-cont {
+    padding: 20px;
+  }
+
+  .image-container img {
+    width: 400px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+  }
+  .image-container figcaption {
+    color: #a8dadc;
+  }
+
+  .image-container .image {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+
+section.first {
+  margin: 7rem 0 0;
+  padding: 4rem 0;
+}
+
+    section.first h2,
+  .status-container h2,
+  .image-container h2,
+  .details h2 {
+    font-size: 3rem;
+  }
+
+  section.first img {
+    width: 900px;
+  }
+
+  section.first figcaption {
+    font-size: 1rem;
+  }
+
+  header nav ul {
+    flex-direction: row;
+  }
+
+  section.first {
+    margin: 7rem 0;
+  }
+
+.status-container .cards .card-status  {
+   width: 50%; 
+}
+
+.image-container img {
+  width: 300px;
+}
+
+
+}
+
+
+@media (min-width: 992px) {
+
+
+
+.status-container .cards .card-status  {
+   width: 33%; 
+}
+
+}
+
+

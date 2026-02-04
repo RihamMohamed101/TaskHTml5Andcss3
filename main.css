@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arimo", sans-serif;
+  background-color: #0a1f3a;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 0;
+  /* height: 100vh; */
+  position: relative;
+}
+
+header h1 {
+  background-image: linear-gradient(#ee7b57, #f3a562);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 1rem 0;
+  font-size: 3rem;
+}
+
+header p {
+  width: 70%;
+  color: #a8dadc;
+  font-size: 1rem;
+  margin: 1rem auto;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0;
+}
+header nav ul li a {
+  display: inline-block;
+  text-decoration: none;
+  color: #f3a562;
+  padding: 7px;
+  margin-top: .3rem;
+  font-size: 1rem;
+}
+
+header nav ul::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: #a8dadc;
+  bottom: 0;
+  left: 0;
+}
+
+section.first {
+  margin: 5rem 0 0;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+section.first h2,
+.status-container h2,
+.image-container h2,
+.details h2 {
+  color: #e9c46a;
+  font-size: 2rem;
+  margin: 3rem 0;
+}
+
+section.first img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+section.first figure {
+  margin: 1rem 0;
+}
+
+section.first figcaption {
+  color: #a8dadc;
+  font-size: .8rem;
+  font-style: italic;
+}
+
+section.first .st {
+  color: white;
+}
+
+section.first .st p:first-child {
+  margin: 0.7rem 0;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.status-container,
+.image-container,
+.details,
+footer {
+  text-align: center;
+  padding: 3rem 0;
+  color: #fff;
+}
+
+.status-container .cards,
+.image-container .card {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.status-container .cards .card-status {
+  padding: 20px;
+}
+
+.status-container .cards .card-status .card-status-cont {
+  background-color: #0f2a4d;
+  text-align: left;
+  border-radius: 15px;
+  border: 1px solid #a8dadc;
+  padding: 10px;
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.status-container .cards .card-status .card-status-cont:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 2px 15px #ff3c3c;
+}
+
+.status-container .cards .card-status .card-status-cont h3 {
+  margin: 10px 0;
+}
+
+.status-container .cards .card-status .card-status-cont p {
+  margin: 15px 0;
+}
+
+progress {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 90%;
+  height: 16px;
+  border: none;
+}
+
+progress::-webkit-progress-bar {
+  background-color: #3b5a75;
+  border-radius: 20px;
+}
+
+progress::-webkit-progress-value {
+  background: #ff3c3c;
+  border-radius: 20px;
+}
+
+.f::-webkit-progress-value {
+  background: linear-gradient(to right, #ff3c3c, #ff8c42);
+  border-radius: 20px;
+
+  border: 4px solid #3b5a75;
+}
+
+.image-container img {
+  width: 300px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+.image-container figcaption {
+  color: #a8dadc;
+}
+
+.image-container .image {
+  padding: 20px;
+}
+
+.about {
+  padding: 3rem 0;
+  color: #fff;
+}
+
+.about .cont {
+  background-color: #21303e;
+  border-radius: 20px;
+  padding: 1.3rem;
+  border: 1px solid #3b5a75;
+}
+
+.about .cont h3 {
+  margin: 1rem 0;
+}
+
+.about .cont ul li {
+  margin: 1rem 0;
+}
+
+details {
+  text-align: left;
+  margin: 1rem 0;
+  border: 1px solid #f4a261;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+details summary {
+  font-size: 1rem;
+  color: #f4a261;
+  margin-bottom: 0.7rem;
+}
+
+footer {
+  position: relative;
+}
+
+footer::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: #a8dadc;
+  top: 0;
+  left: 0;
+}
+
+footer p {
+  color: #a8dadc;
+  margin: 1rem 0;
+}
+
+footer a {
+  color: #ff8c42;
+}
+
+
+
